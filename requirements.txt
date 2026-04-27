@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+pgmpy
+ucimlrepo
+jupytext
+jupyter
+matplotlib
+seaborn
